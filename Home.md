@@ -72,4 +72,4 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 <br/>
 [Persona 2](https://github.com/htmw/2025S-Techno-Stack/blob/main/Personas/Thomas.png)
 <br/>
-[Persona 3](https://github.com/htmw/2025S-Techno-Stack/blob/main/Personas/aarav%20sharma.png
+[Persona 3](https://github.com/htmw/2025S-Techno-Stack/blob/main/Personas/aarav%20sharma.png)
