@@ -2,7 +2,6 @@
 
 ## Team - Techno Stack
 <img src="https://github.com/htmw/2025S-Techno-Stack/blob/main/logo/logo.png" width="150"/>  
-***
 
 ## Project Description
 
