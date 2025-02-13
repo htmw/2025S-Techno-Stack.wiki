@@ -35,7 +35,7 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 |---------------------|----------------|------|----------|
 | **Backend** | Flask | <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmD38KsMgEwahtWc_Nfs5ZVktP9dBc36MUZA&s" width="50"/> | Lightweight Python framework for building RESTful APIs. |
 | **Backend** | Node.js | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" width="50"/> | Event-driven, non-blocking backend for real-time operations. |
-| **Frontend** | Next.js | <img src="https://seeklogo.com/images/N/next-js-logo-7929BCD36F-seeklogo.com.png" width="50"/> | Server-side rendering and static site generation for fast web apps. |
+| **Frontend** | Next.js | <img src="https://i.pinimg.com/736x/4a/2b/e7/4a2be73b1e2efb44355436c40bf496dd.jpg" width="50"/> | Server-side rendering and static site generation for fast web apps. |
 | **Frontend** | TypeScript | <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" width="50"/> | Statically typed JavaScript for improved maintainability. |
 | **Database** | PostgreSQL | <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" width="50"/> | Reliable and scalable relational database for secure data storage. |
 | **APIs** | Financial News API & Polygon API | <img src="https://avatars.githubusercontent.com/u/25178434?s=200&v=4" width="50"/> | Provides real-time financial news and stock market data. |
