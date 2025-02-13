@@ -1,7 +1,7 @@
 # Project Name - InvestIQ
 
 ## Team - Techno Stack
-
+<img src="https://github.com/htmw/2025S-Techno-Stack/blob/main/logo/logo.png" width="150"/>  
 ***
 
 ## Project Description
@@ -53,16 +53,16 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 ## CS691 - Sprint 2025 Deliverables
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video]() | [Download Deliverable 0 Presentation Video]()
-<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=odoVZ6lCSVw) | [Download Deliverable 0 Presentation Video]()
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/InvestIQ%20.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/InvestIQ%20.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 
 ### Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.docx">Download Team Working Agreement as Word Document</a>
 
 ### Retrospective
-1. [Watch Deliverable 0 Retrospective Video]() | [Download Deliverable 0 Retrospective Video]()
+1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=auVK39_kwLk) | [Download Deliverable 0 Retrospective Video]()
 ***
 
 ## Additional Project Artifacts
