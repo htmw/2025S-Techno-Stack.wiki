@@ -30,22 +30,24 @@ Your Project Description goes here.
 
 ### Technologies & Tools
 
+### Technologies & Tools
+
 | Technology Category | Technology Name | Logo | Use Case |
 |---------------------|----------------|------|----------|
-| **Backend** | Flask | ![Flask](https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg) | Lightweight Python framework for building RESTful APIs. |
-| **Backend** | Node.js | ![Node.js](https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg) | Event-driven, non-blocking backend for real-time operations. |
-| **Frontend** | Next.js | ![Next.js](https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg) | Server-side rendering and static site generation for fast web apps. |
-| **Frontend** | TypeScript | ![TypeScript](https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg) | Statically typed JavaScript for improved maintainability. |
-| **Database** | PostgreSQL | ![PostgreSQL](https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg) | Reliable and scalable relational database for secure data storage. |
-| **APIs** | Financial News API & Polygon API | ![Polygon.io](https://polygon.io/static/logo.png) | Provides real-time financial news and stock market data. |
-| **Machine Learning** | PyTorch | ![PyTorch](https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg) | Deep learning framework for building AI models. |
-| **Hosting & Deployment** | Vercel | ![Vercel](https://upload.wikimedia.org/wikipedia/commons/f/fa/Vercel_logo_black.svg) | High-performance deployment platform for frontend applications. |
-| **Hosting & Deployment** | DigitalOcean | ![DigitalOcean](https://upload.wikimedia.org/wikipedia/commons/f/ff/DigitalOcean_logo.svg) | Cloud hosting service for scalable backend deployments. |
-| **Development Tools** | Visual Studio Code | ![VS Code](https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg) | Code editor with built-in debugging and extensions. |
-| **Development Tools** | Postman | ![Postman](https://upload.wikimedia.org/wikipedia/commons/6/6a/Postman-logo.svg) | API testing tool for verifying endpoints. |
-| **Development Tools** | Git | ![Git](https://upload.wikimedia.org/wikipedia/commons/3/3f/Git_icon.svg) | Version control system for tracking code changes. |
-| **Development Tools** | Docker | ![Docker](https://upload.wikimedia.org/wikipedia/commons/4/4e/Docker_%28container_engine%29_logo.svg) | Containerization for consistent development environments. |
-| **Development Tools** | Slack | ![Slack](https://upload.wikimedia.org/wikipedia/commons/7/76/Slack_Icon.png) | Team collaboration and project communication. |
+| **Backend** | Flask | <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" width="50"/> | Lightweight Python framework for building RESTful APIs. |
+| **Backend** | Node.js | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" width="50"/> | Event-driven, non-blocking backend for real-time operations. |
+| **Frontend** | Next.js | <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg" width="50"/> | Server-side rendering and static site generation for fast web apps. |
+| **Frontend** | TypeScript | <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" width="50"/> | Statically typed JavaScript for improved maintainability. |
+| **Database** | PostgreSQL | <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" width="50"/> | Reliable and scalable relational database for secure data storage. |
+| **APIs** | Financial News API & Polygon API | <img src="https://polygon.io/static/logo.png" width="50"/> | Provides real-time financial news and stock market data. |
+| **Machine Learning** | PyTorch | <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg" width="50"/> | Deep learning framework for building AI models. |
+| **Hosting & Deployment** | Vercel | <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Vercel_logo_black.svg" width="50"/> | High-performance deployment platform for frontend applications. |
+| **Hosting & Deployment** | DigitalOcean | <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/DigitalOcean_logo.svg" width="50"/> | Cloud hosting service for scalable backend deployments. |
+| **Development Tools** | Visual Studio Code | <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" width="50"/> | Code editor with built-in debugging and extensions. |
+| **Development Tools** | Postman | <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Postman-logo.svg" width="50"/> | API testing tool for verifying endpoints. |
+| **Development Tools** | Git | <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Git_icon.svg" width="50"/> | Version control system for tracking code changes. |
+| **Development Tools** | Docker | <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Docker_%28container_engine%29_logo.svg" width="50"/> | Containerization for consistent development environments. |
+| **Development Tools** | Slack | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Slack_Icon.png" width="50"/> | Team collaboration and project communication. |
 
 ***
 
