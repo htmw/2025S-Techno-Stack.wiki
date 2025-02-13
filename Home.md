@@ -30,38 +30,38 @@ Your Project Description goes here.
 
 ### Technologies & Tools
 
-### Technologies & Tools
-
 | Technology Category | Technology Name | Logo | Use Case |
 |---------------------|----------------|------|----------|
-| **Backend** | Flask | <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" width="50"/> | Lightweight Python framework for building RESTful APIs. |
+| **Backend** | Flask | <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmD38KsMgEwahtWc_Nfs5ZVktP9dBc36MUZA&s" width="50"/> | Lightweight Python framework for building RESTful APIs. |
 | **Backend** | Node.js | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" width="50"/> | Event-driven, non-blocking backend for real-time operations. |
-| **Frontend** | Next.js | <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg" width="50"/> | Server-side rendering and static site generation for fast web apps. |
+| **Frontend** | Next.js | <img src="https://seeklogo.com/images/N/next-js-logo-7929BCD36F-seeklogo.com.png" width="50"/> | Server-side rendering and static site generation for fast web apps. |
 | **Frontend** | TypeScript | <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" width="50"/> | Statically typed JavaScript for improved maintainability. |
 | **Database** | PostgreSQL | <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" width="50"/> | Reliable and scalable relational database for secure data storage. |
-| **APIs** | Financial News API & Polygon API | <img src="https://polygon.io/static/logo.png" width="50"/> | Provides real-time financial news and stock market data. |
+| **APIs** | Financial News API & Polygon API | <img src="https://avatars.githubusercontent.com/u/25178434?s=200&v=4" width="50"/> | Provides real-time financial news and stock market data. |
 | **Machine Learning** | PyTorch | <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg" width="50"/> | Deep learning framework for building AI models. |
-| **Hosting & Deployment** | Vercel | <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Vercel_logo_black.svg" width="50"/> | High-performance deployment platform for frontend applications. |
+| **Hosting & Deployment** | Vercel | <img src="https://logos-world.net/wp-content/uploads/2024/10/Vercel-Logo.jpg" width="50"/> | High-performance deployment platform for frontend applications. |
 | **Hosting & Deployment** | DigitalOcean | <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/DigitalOcean_logo.svg" width="50"/> | Cloud hosting service for scalable backend deployments. |
 | **Development Tools** | Visual Studio Code | <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" width="50"/> | Code editor with built-in debugging and extensions. |
-| **Development Tools** | Postman | <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Postman-logo.svg" width="50"/> | API testing tool for verifying endpoints. |
+| **Development Tools** | Postman | <img src="https://cdn.worldvectorlogo.com/logos/postman.svg" width="50"/> | API testing tool for verifying endpoints. |
 | **Development Tools** | Git | <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Git_icon.svg" width="50"/> | Version control system for tracking code changes. |
 | **Development Tools** | Docker | <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Docker_%28container_engine%29_logo.svg" width="50"/> | Containerization for consistent development environments. |
 | **Development Tools** | Slack | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Slack_Icon.png" width="50"/> | Team collaboration and project communication. |
 
 ***
 
-## CS691 - Fall 2022 Deliverables
+## CS691 - Sprint 2025 Deliverables
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()]
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 0 Presentation Video]() | [Download Deliverable 0 Presentation Video]()
+<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 
 ### Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.docx">Download Team Working Agreement as Word Document</a>
 
+### Retrospective (Sprint Reviews)
+1. [Watch Deliverable 0 Retrospective Video]() | [Download Deliverable 0 Retrospective Video]()
 ***
 
 ## Additional Project Artifacts
