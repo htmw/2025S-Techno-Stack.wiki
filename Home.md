@@ -6,24 +6,25 @@
 
 ## Project Description
 
-Your Project Description goes here.
+InvestIQ is a wise investment assistant that helps investors understand market trends, track real-time financial news, and make better financial decisions. Unlike essential platforms that only show raw data, InvestIQ uses AI to analyze stock trends and news, providing personalized insights and risk alerts. It helps users stay updated with market sentiment, get tailored investment advice, and make informed trading choices in one easy-to-use platform.
 
+[Read Project Description as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Project%20Description/Project%20Description.pdf) | [Download Project Description as Docx](https://github.com/htmw/2025S-Techno-Stack/blob/main/Project%20Description/Project%20Description.docx)
 ***
 
 ## Team Members
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Ruchitha Reddy Kuthuru - Product Manager & Full Stack Developer (<a href="mailto:rk04332n@pace.edu">rk04332n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Mahidhar Reddy Kandula - Machine Learning Engineer (<a href="mailto:mk64394n@pace.edu">mk64394n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Techno-Stack/blob/main/Photos/ruchitha.png" width="250"><br />Ruchitha Reddy Kuthuru - Product Manager & Full Stack Developer (<a href="mailto:rk04332n@pace.edu">rk04332n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Techno-Stack/blob/main/Photos/mahidhar.png" width="250"><br />Mahidhar Reddy Kandula - Machine Learning Engineer (<a href="mailto:mk64394n@pace.edu">mk64394n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Afrida Mehanaz Shaik - Machine Learning Engineer (<a href="mailto:as36597n@pace.edu">as36597n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Sharan Jagini - Backend Engineer & Tester (<a href="mailto:sj56091n@pace.edu">sj56091n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Techno-Stack/blob/main/Photos/afrida.png" width="250"><br />Afrida Mehanaz Shaik - Machine Learning Engineer (<a href="mailto:as36597n@pace.edu">as36597n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Techno-Stack/blob/main/Photos/sharan.png" width="250"><br />Sharan Jagini - Backend Engineer & Tester (<a href="mailto:sj56091n@pace.edu">sj56091n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Nadeem Hussain Shaik - Frontend Developer (<a href="mailto:ns38406n@pace.edu">ns38406n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Shrinidhi Daheechi - Frontend Developer (<a href="mailto:sd69205n@pace.edu">sd69205n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Techno-Stack/blob/main/Photos/nadeem.png" width="250"><br />Nadeem Hussain Shaik - Frontend Developer (<a href="mailto:ns38406n@pace.edu">ns38406n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Techno-Stack/blob/main/Photos/shrinidhi.png" width="250"><br />Shrinidhi Daheechi - Frontend Developer (<a href="mailto:sd69205n@pace.edu">sd69205n@pace.edu</a>)</td>
   </tr>
 </table>
 
@@ -60,7 +61,7 @@ Your Project Description goes here.
 ### Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.docx">Download Team Working Agreement as Word Document</a>
 
-### Retrospective (Sprint Reviews)
+### Retrospective
 1. [Watch Deliverable 0 Retrospective Video]() | [Download Deliverable 0 Retrospective Video]()
 ***
 
