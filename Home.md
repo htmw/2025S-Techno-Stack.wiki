@@ -48,6 +48,8 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 | **Development Tools** | Slack | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Slack_Icon.png" width="50"/> | Team collaboration and project communication. |
 
 ***
+### link:
+[InvestIQ Website Link](https://2025-s-techno-stack.vercel.app/)
 
 ## CS691 - Sprint 2025 Deliverables
 
@@ -56,12 +58,30 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/InvestIQ%20.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/InvestIQ%20.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
+2. [Watch Deliverable 1 Presentation Video]() | [Download Deliverable 1 Presentation Video]()
+<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch Deliverable 1 Demo Video]() | [Download Deliverable 1 Demo Video]()
+<br />1d. [Frontend Code]()
+
 
 ### Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.docx">Download Team Working Agreement as Word Document</a>
 
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=auVK39_kwLk) | [Download Deliverable 0 Retrospective Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/video%20retrospective%200.mp4)
+2. [Watch Deliverable 1 Retrospective Video]() | <a id="raw-url" href="">Download Deliverable 1 Retrospective Video</a>
+
+### Architecture Diagram
+
+- [Conceptual Architecture Diagram]()
+- [Context Diagram]()
+- [Sequence Diagram]()
+- [State Diagram]()
+- [Class Diagram]()
+- [ER Diagram]()
+
+
 ***
 
 ## Additional Project Artifacts
@@ -72,3 +92,10 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 [Persona 2](https://github.com/htmw/2025S-Techno-Stack/blob/main/Personas/Thomas.png)
 <br/>
 [Persona 3](https://github.com/htmw/2025S-Techno-Stack/blob/main/Personas/aarav%20sharma.png)
+
+### User Stories
+
+[View User Stories & Acceptance Criteria Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories & Acceptance Criteria as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases Sprint 1 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 1 as Excel Workbook</a>
