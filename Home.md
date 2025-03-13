@@ -59,10 +59,10 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/InvestIQ%20.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video]() | [Download Deliverable 1 Presentation Video]()
-<br />2a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%201/InvestIQ__Sprint_01(ppt).pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%201/InvestIQ__Sprint_01(ppt).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Deliverable 1 Demo Video]() | [Download Deliverable 1 Demo Video]()
-<br />2d. [Frontend Code]()
+<br />2d. [Frontend Code](https://github.com/htmw/2025S-Techno-Stack/tree/main/code/investiq)
 
 
 ### Team Working Agreement
@@ -70,16 +70,14 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=auVK39_kwLk) | [Download Deliverable 0 Retrospective Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/video%20retrospective%200.mp4)
-2. [Watch Deliverable 1 Retrospective Video]() | <a id="raw-url" href="">Download Deliverable 1 Retrospective Video</a>
+2. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=p1zPEhs5g5I) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%201/retrospective%201.mp4">Download Deliverable 1 Retrospective Video</a>
 
 ### Architecture Diagram
 
-- [Conceptual Architecture Diagram]()
-- [Context Diagram]()
-- [Sequence Diagram]()
-- [State Diagram]()
-- [Class Diagram]()
-- [ER Diagram]()
+- [Conceptual Architecture Diagram](https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/architecture%20diagram.png)
+- [Context Diagram](https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/context%20diagram.png)
+- [Sequence Diagram](https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/sequence%20diagram%20.png)
+- [Class Diagram](https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/class%20diagram%20investiq.png)
 
 
 ***
@@ -95,7 +93,7 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 
 ### User Stories
 
-[View User Stories & Acceptance Criteria Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories & Acceptance Criteria as Excel Workbook</a>
+[View User Stories & Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/User%20Stories.xlsx">Download User Stories & Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases Sprint 1 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 1 as Excel Workbook</a>
+[View Test Cases Sprint 1 PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/Test%20Cases%20Sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
