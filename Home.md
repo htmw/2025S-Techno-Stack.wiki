@@ -48,7 +48,7 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 | **Development Tools** | Slack | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Slack_Icon.png" width="50"/> | Team collaboration and project communication. |
 
 ***
-### link:
+### Website Link:
 [InvestIQ Website Link](https://2025-s-techno-stack.vercel.app/)
 
 ## CS691 - Sprint 2025 Deliverables
