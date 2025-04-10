@@ -64,6 +64,12 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 <br />2c. [Watch Deliverable 1 Demo Video](https://www.youtube.com/watch?v=8F9wcHs7cEI) | [Download Deliverable 1 Demo Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%201/demo.mp4)
 <br />2d. [Frontend Code](https://github.com/htmw/2025S-Techno-Stack/tree/main/code/investiq)
 
+3. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=jge2oeO503c) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%202/presentation.mp4)
+<br />3a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%202/PPT.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%202/PPT.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />3c. [Watch Deliverable 2 Demo Video](https://youtu.be/mKSTBPGUNSA) | [Download Deliverable 2 Demo Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%202/Demo.mp4)
+<br />3d. [Frontend Code](https://github.com/htmw/2025S-Techno-Stack/tree/main/code/investiq)
+
 
 ### Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Team%20Agreement/Team%20Working%20Agreement%20-%20Technostack.docx">Download Team Working Agreement as Word Document</a>
@@ -71,6 +77,8 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=auVK39_kwLk) | [Download Deliverable 0 Retrospective Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/video%20retrospective%200.mp4)
 2. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=p1zPEhs5g5I) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%201/retrospective%201.mp4">Download Deliverable 1 Retrospective Video</a>
+3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/QmSjPaKOZ2k) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%202/Retrospective.mp4">Download Deliverable 2 Retrospective Video</a>
+
 
 ### Architecture Diagram
 
@@ -97,3 +105,5 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 
 ### Application Test Cases
 [View Test Cases Sprint 1 PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/Test%20Cases%20Sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
+
+[View Test Cases Sprint 2 PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/Test%20Case%20Sprint%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/artifacts/Test%20Case%20Sprint%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
