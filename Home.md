@@ -51,6 +51,23 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 ### Website Link:
 [InvestIQ Website Link](https://2025-s-techno-stack.vercel.app/)
 
+## Demo Video
+[Watch Demo Video]() | [Download Demo Video]()
+
+## Manuals
+### User Manual
+[View User Manual](https://github.com/htmw/2025S-Techno-Stack/blob/main/Manuals/InvestIQ%20User%20Manual.pdf) | [Download User Manual](https://github.com/htmw/2025S-Techno-Stack/blob/main/Manuals/InvestIQ%20User%20Manual.docx)
+
+### API Documentation
+[View API Documentation](https://github.com/htmw/2025S-Techno-Stack/blob/main/Manuals/InvestIQ%20API%20Documentation.pdf) | [Download API Documentation](https://github.com/htmw/2025S-Techno-Stack/blob/main/Manuals/InvestIQ%20API%20Documentation.docx)
+
+### Deployment Manual
+[View Deployment Manual](https://github.com/htmw/2025S-Techno-Stack/blob/main/Manuals/InvestIQ%20Deployment%20Manual.pdf) | [Download Deployment Manual](https://github.com/htmw/2025S-Techno-Stack/blob/main/Manuals/InvestIQ%20Deployment%20Manual.docx)
+
+### Technical Paper
+[View Technical Paper](https://github.com/htmw/2025S-Techno-Stack/blob/main/Manuals/InvestIQ%20-%20Techno%20Stack%20-%20Technical%20Paper.pdf) | [Download Technical Paper](https://github.com/htmw/2025S-Techno-Stack/blob/main/Manuals/InvestIQ%20-%20Techno%20Stack%20-%20Technical%20Paper.docx)
+
+
 ## CS691 - Sprint 2025 Deliverables
 
 ### Presentations (Sprint Reviews)
