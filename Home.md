@@ -87,7 +87,7 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 <br />3c. [Watch Deliverable 2 Demo Video](https://youtu.be/mKSTBPGUNSA) | [Download Deliverable 2 Demo Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%202/Demo.mp4)
 <br />3d. [Frontend Code](https://github.com/htmw/2025S-Techno-Stack/tree/main/code/investiq)
 
-4. [Watch Deliverable 3 Presentation Video]() | [Download Deliverable 3 Presentation Video]()
+4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=Xti_vQl8CV4) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/sprint%203.mp4)
 <br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/InvestIQ%20Sprint%203.pdf)
 <br />4b. <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/InvestIQ%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />4c. [Watch Deliverable 3 Demo Video](https://www.youtube.com/watch?v=7c3ccP9r_T8) | [Download Deliverable 3 Demo Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/demo.mp4)
