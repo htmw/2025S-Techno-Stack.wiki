@@ -88,10 +88,10 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 <br />3d. [Frontend Code](https://github.com/htmw/2025S-Techno-Stack/tree/main/code/investiq)
 
 4. [Watch Deliverable 3 Presentation Video]() | [Download Deliverable 3 Presentation Video]()
-<br />3a. [View Deliverable 3 Presentation Slides as PDF]()
-<br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />3c. [Watch Deliverable 3 Demo Video]() | [Download Deliverable 3 Demo Video]()
-<br />3d. [Final Code](https://github.com/htmw/2025S-Techno-Stack/tree/main/code)
+<br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/InvestIQ%20Sprint%203.pdf)
+<br />4b. <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/InvestIQ%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />4c. [Watch Deliverable 3 Demo Video]() | [Download Deliverable 3 Demo Video]()
+<br />4d. [Final Code](https://github.com/htmw/2025S-Techno-Stack/tree/main/code)
 
 
 ### Team Working Agreement
@@ -104,7 +104,7 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 4. [Watch Deliverable 3 Retrospective Video]() | <a id="raw-url" href="">Download Deliverable 3 Retrospective Video</a>
 
 ### Sprint Planning
-1. [Watch Sprint 3 Planning]() | [Download Sprint 3 Planning]()
+1. [Watch Sprint 3 Planning](https://www.youtube.com/watch?v=pvMUXL3FtNk) | [Download Sprint 3 Planning](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/techno%20stack%20sprint%203%20planning.mp4)
 
 ### Architecture Diagram
 
