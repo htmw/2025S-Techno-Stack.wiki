@@ -101,7 +101,7 @@ InvestIQ is a wise investment assistant that helps investors understand market t
 1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=auVK39_kwLk) | [Download Deliverable 0 Retrospective Video](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%200/video%20retrospective%200.mp4)
 2. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=p1zPEhs5g5I) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%201/retrospective%201.mp4">Download Deliverable 1 Retrospective Video</a>
 3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/QmSjPaKOZ2k) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%202/Retrospective.mp4">Download Deliverable 2 Retrospective Video</a>
-4. [Watch Deliverable 3 Retrospective Video]() | <a id="raw-url" href="">Download Deliverable 3 Retrospective Video</a>
+4. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=YQmoPPsM88g) | <a id="raw-url" href="https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/retrospective%203%20techno%20stack%20.mp4">Download Deliverable 3 Retrospective Video</a>
 
 ### Sprint Planning
 1. [Watch Sprint 3 Planning](https://www.youtube.com/watch?v=pvMUXL3FtNk) | [Download Sprint 3 Planning](https://github.com/htmw/2025S-Techno-Stack/blob/main/Presentation/Sprint%203/techno%20stack%20sprint%203%20planning.mp4)
